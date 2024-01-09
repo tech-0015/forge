@@ -1,0 +1,42 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/forge",
+    "crates/forge-cache",
+    "crates/forge-cas",
+    "crates/forge-cli",
+    "crates/forge-core",
+    "crates/forge-corpus",
+    "crates/forge-exec",
+    "crates/forge-graph",
+    "crates/forge-plan",
+    "crates/forge-report",
+    "crates/forge-sandbox",
+]
+
+[workspace.package]
+version = "0.4.0"
+edition = "2021"
+rust-version = "1.74"
+license = "Apache-2.0"
+repository = "https://github.com/tech-0015/forge"
+
+[workspace.dependencies]
+forge = { path = "crates/forge" }
+forge-cache = { path = "crates/forge-cache" }
+forge-cas = { path = "crates/forge-cas" }
+forge-core = { path = "crates/forge-core" }
+forge-corpus = { path = "crates/forge-corpus" }
+forge-exec = { path = "crates/forge-exec" }
+forge-graph = { path = "crates/forge-graph" }
+forge-plan = { path = "crates/forge-plan" }
+forge-report = { path = "crates/forge-report" }
+forge-sandbox = { path = "crates/forge-sandbox" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+panic = "abort"
+
+[profile.test]
+opt-level = 1
