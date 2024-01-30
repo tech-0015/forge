@@ -1,0 +1,15 @@
+[package]
+name = "forge-sandbox"
+description = "What an action is allowed to see: input staging, path layout and the environment."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+forge-cas.workspace = true
+forge-core.workspace = true
+
+[lints.rust]
+missing_debug_implementations = "warn"
