@@ -1,0 +1,15 @@
+[package]
+name = "forge-plan"
+description = "The build description language, target names, and turning declared targets into actions."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+forge-core.workspace = true
+forge-graph.workspace = true
+
+[lints.rust]
+missing_debug_implementations = "warn"
