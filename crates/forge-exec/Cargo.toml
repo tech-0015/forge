@@ -1,0 +1,15 @@
+[package]
+name = "forge-exec"
+description = "Deciding what runs next: worker leases, the ready set, and driving a graph to completion."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+forge-core.workspace = true
+forge-graph.workspace = true
+
+[lints.rust]
+missing_debug_implementations = "warn"
