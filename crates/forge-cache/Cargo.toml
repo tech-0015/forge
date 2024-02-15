@@ -1,0 +1,17 @@
+[package]
+name = "forge-cache"
+description = "The action cache: what an action was keyed on, and what it produced last time."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+forge-cas.workspace = true
+forge-core.workspace = true
+forge-graph.workspace = true
+forge-sandbox.workspace = true
+
+[lints.rust]
+missing_debug_implementations = "warn"
