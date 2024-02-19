@@ -1,0 +1,14 @@
+[package]
+name = "forge-report"
+description = "What a build did: events, diagnostics and the summary a caller reads."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+forge-core.workspace = true
+
+[lints.rust]
+missing_debug_implementations = "warn"
