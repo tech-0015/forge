@@ -1,0 +1,18 @@
+[package]
+name = "forge"
+description = "The Forge facade: every subsystem re-exported, plus the end-to-end build entry point."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+forge-cache.workspace = true
+forge-cas.workspace = true
+forge-core.workspace = true
+forge-exec.workspace = true
+forge-graph.workspace = true
+forge-plan.workspace = true
+forge-report.workspace = true
+forge-sandbox.workspace = true
