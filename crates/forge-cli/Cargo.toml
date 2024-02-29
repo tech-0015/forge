@@ -1,0 +1,19 @@
+[package]
+name = "forge-cli"
+description = "The forge command-line entry point."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "forge"
+path = "src/main.rs"
+
+[dependencies]
+forge.workspace = true
+forge-core.workspace = true
+
+[dependencies.forge-plan]
+workspace = true
